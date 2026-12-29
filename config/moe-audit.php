@@ -4,6 +4,11 @@ declare(strict_types=1);
 
 return [
     /*
+    | Muat migrasi bawaan package otomatis (set false jika host app sudah punya tabel sendiri).
+    */
+    'load_migrations' => (bool) env('MOE_AUDIT_LOAD_MIGRATIONS', true),
+
+    /*
     | Nama koneksi database untuk tabel activity_logs (null = default).
     */
     'connection' => env('MOE_AUDIT_CONNECTION'),
